@@ -35,8 +35,7 @@ class DataController(BaseController):
                     project_path,
                     random_key + "_" + clean_filename
                     )
-            
-        return new_file_path, random_key
+        return new_file_path, random_key + "_" + clean_filename
 
 
     def get_clean_filename(self, orig_filename: str):
@@ -45,5 +44,4 @@ class DataController(BaseController):
 
         # Replace spaces with underscore
         cleaned_filename = cleaned_filename.replace(" ", "_")
-
         return cleaned_filename
